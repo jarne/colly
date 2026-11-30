@@ -198,7 +198,7 @@ importers:
         version: 9.0.3
       metascraper:
         specifier: ^5.43.4
-        version: 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+        version: 5.58.10(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-description:
         specifier: ^5.43.4
         version: 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
@@ -927,6 +927,10 @@ packages:
   '@kikobeats/time-span@1.0.13':
     resolution: {integrity: sha512-CfBK4/EZ73uN/6b5/wOfvWju1Ev/6H+uXqS2Vqd7/dEQTyOsvv4BdOHDqESp4Efa9YyrPPvN3IHU+C4z9FAo3Q==}
     engines: {node: '>= 18'}
+
+  '@metascraper/helpers@5.58.10':
+    resolution: {integrity: sha512-vd3BHquVVitMFVO0z+TDezMtNwWAEoeI8E5t35GrRPY7eEf3JkAWLhI5D3Zx6ofsq9DbfM9BxPtoNXNawbSIgA==}
+    engines: {node: '>= 22.13'}
 
   '@metascraper/helpers@5.58.7':
     resolution: {integrity: sha512-4mLJsY7WV9EDY//ibLrDolH1yf3MFs/v6m1FET+pSkTw5w+dgXgW1M/Qxv9plzgj55JCd4JBbbL5ublzBwVBWw==}
@@ -2293,6 +2297,9 @@ packages:
   memoize-one@6.0.0:
     resolution: {integrity: sha512-rkpe71W0N0c0Xz6QD0eJETuWAJGnJ9afsl1srmwPrI+yBCkge5EycXXbYRyvL29zZVUWQCY7InPRCv3GDXuZNw==}
 
+  memoize-one@7.0.0:
+    resolution: {integrity: sha512-2N/rFuzS9eTTDXVmo/PO86KmapXPCOqDgR3eOnmWW1NVW8YXGzXcTWMKiGq/VAsYVl42Pd8rQ2DMsoYunIATLw==}
+
   memory-pager@1.5.0:
     resolution: {integrity: sha512-ZS4Bp4r/Zoeq6+NLJpP+0Zzm0pR8whtGPf1XExKLJBAczGMnSi3It14OiNCStjQjM6NU1okjQGSxgEZN8eBYKg==}
 
@@ -2320,8 +2327,8 @@ packages:
     resolution: {integrity: sha512-mAL7QGDkqnQ4vFmsKj1c+XjOvfcVEFm6GlmuYzgNGIawuL0JLfamxDI6fakyf7mkXhZHX/WNGVdKTiGLVgQsGg==}
     engines: {node: '>= 22'}
 
-  metascraper@5.58.7:
-    resolution: {integrity: sha512-BlLnBeqAkiL8gGi2wgnIyRsJpHewE4psWhMIMdORDBDoeDstg5tlupllFTM/BDLIh92wFJRLoJYZLty3cv+YaA==}
+  metascraper@5.58.10:
+    resolution: {integrity: sha512-suCwS06TnAu2MM4ZuyZ8vtaVUPsF6t0Y55dwHpd0bDqV3mGrOPVFafs1d451kc8JVQTQNDtxVuusaRbMQGBqjQ==}
     engines: {node: '>= 22'}
 
   methods@1.1.2:
@@ -3754,6 +3761,38 @@ snapshots:
 
   '@kikobeats/time-span@1.0.13': {}
 
+  '@metascraper/helpers@5.58.10(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))':
+    dependencies:
+      audio-extensions: 0.0.0
+      chrono-node: 2.10.3
+      condense-whitespace: 3.0.0
+      data-uri-utils: 1.0.16
+      debug-logfmt: 1.4.20(debug@4.4.3(supports-color@5.5.0))
+      entities: 8.1.0
+      file-extension: 4.0.5
+      has-values: 2.0.1
+      image-extensions: 1.1.0
+      is-relative-url: 4.1.1
+      is-uri: 1.2.14
+      iso-639-3: 3.0.1
+      isostring: 0.0.1
+      jsdom: 30.1.3(@noble/hashes@1.8.0)
+      jsonrepair: 3.15.0
+      lodash: 4.18.1
+      memoize-one: 7.0.0
+      microsoft-capitalize: 1.0.8
+      mime: 4.1.2
+      normalize-url: 9.0.1
+      re2: 1.27.1
+      smartquotes: 2.3.2
+      tldts: 7.5.4
+      url-regex-safe: 4.0.0(re2@1.27.1)
+      video-extensions: 2.0.0
+    transitivePeerDependencies:
+      - '@noble/hashes'
+      - canvas
+      - debug
+
   '@metascraper/helpers@5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))':
     dependencies:
       audio-extensions: 0.0.0
@@ -5160,6 +5199,8 @@ snapshots:
 
   memoize-one@6.0.0: {}
 
+  memoize-one@7.0.0: {}
+
   memory-pager@1.5.0: {}
 
   merge-descriptors@2.0.0: {}
@@ -5208,9 +5249,9 @@ snapshots:
       - canvas
       - debug
 
-  metascraper@5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
+  metascraper@5.58.10(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
     dependencies:
-      '@metascraper/helpers': 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+      '@metascraper/helpers': 5.58.10(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       cheerio: 1.2.0
       debug-logfmt: 1.4.20(debug@4.4.3(supports-color@5.5.0))
       whoops: 5.1.5
