@@ -268,7 +268,7 @@ importers:
         version: 17.14.0
       lingo.dev:
         specifier: ^0.138.0
-        version: 0.138.12(@types/node@26.6.11)(@types/react@19.3.3)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0)
+        version: 0.138.13(@types/node@26.6.11)(@types/react@19.3.3)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0)
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -2460,8 +2460,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lingo.dev@0.138.12:
-    resolution: {integrity: sha512-YY2VCDVk9GneOunrm48b3l8g2gg+U0tTlGN6O9BO2a7JgBCi4et6ItjKA3PQgpF/0Ojc3J+m6Zzcg2eecMDFKQ==}
+  lingo.dev@0.138.13:
+    resolution: {integrity: sha512-Kus4/oF/2FeuddClFH1jy7cCbjNCC6+TMCAQCZOzFWwhLzgjtuAkGjlx67gMrKRJDqJQ2OpmfgYltJIlMItrkg==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -5911,7 +5911,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lingo.dev@0.138.12(@types/node@26.6.11)(@types/react@19.3.3)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0):
+  lingo.dev@0.138.13(@types/node@26.6.11)(@types/react@19.3.3)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0):
     dependencies:
       '@ai-sdk/anthropic': 3.0.117(zod@4.6.6)
       '@ai-sdk/google': 3.0.122(zod@4.6.6)
