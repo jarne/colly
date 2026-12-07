@@ -210,7 +210,7 @@ importers:
         version: 5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-logo-favicon:
         specifier: ^5.43.6
-        version: 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+        version: 5.58.12(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-title:
         specifier: ^5.43.4
         version: 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
@@ -912,8 +912,8 @@ packages:
     resolution: {integrity: sha512-O+RcZAhYvzNxyLkQJR6RRq0JIHPZqFIj8wktXO7LNJxxZl01dP0NNxPS8lJu9ji6EIyMEvfUBOViUNARwLptKA==}
     engines: {node: '>= 18'}
 
-  '@keyvhq/memoize@2.2.13':
-    resolution: {integrity: sha512-Ach5mcSriAdGaAc1QuWW1zBEj/roLbNABS7GgoeeWZfqNcVKZ9ebiIC44lIo+FKdRjwNiEKA95GZm7ScuH/tOQ==}
+  '@keyvhq/memoize@2.3.0':
+    resolution: {integrity: sha512-DJuQbch+JSX6kGmVM7Zi6OjdK7lQ99ASPG84YDlbaVjlIxFNz1YFqiX4DODG07cnVwNZvHyFlOEaGamE9miniw==}
     engines: {node: '>= 20'}
 
   '@kikobeats/cacheable-request@7.0.7':
@@ -2315,8 +2315,8 @@ packages:
     resolution: {integrity: sha512-xt9nkbKIEej1X0FxKA7txmEld8ADwymjqRCRSOZOj/WM2FzwLRIS+DPBc5+9jN8bZQaqUdiUwDcsN9q4IyXFOw==}
     engines: {node: '>= 22'}
 
-  metascraper-logo-favicon@5.58.7:
-    resolution: {integrity: sha512-nAsxFV7SRmsoRpr6ys0w+4DmHArm2K0Up5XuWR2ymO/EdNPVGtMAe+Pe0G3o9AQCLw9qUjWuNeM5bKf//ev8Lg==}
+  metascraper-logo-favicon@5.58.12:
+    resolution: {integrity: sha512-gCeaviqsOvXThDNQrlR/+rg1IacU+bpPSarLz2opqYaor9T5gE312Us+BGIcemuwisB6rgxYRIfM05soT04YJA==}
     engines: {node: '>= 22'}
 
   metascraper-logo@5.58.11:
@@ -3738,7 +3738,7 @@ snapshots:
 
   '@keyvhq/core@2.2.10': {}
 
-  '@keyvhq/memoize@2.2.13':
+  '@keyvhq/memoize@2.3.0':
     dependencies:
       '@keyvhq/core': 2.2.10
       mimic-fn: 3.1.0
@@ -5228,10 +5228,10 @@ snapshots:
       - canvas
       - debug
 
-  metascraper-logo-favicon@5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
+  metascraper-logo-favicon@5.58.12(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
     dependencies:
-      '@keyvhq/memoize': 2.2.13
-      '@metascraper/helpers': 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+      '@keyvhq/memoize': 2.3.0
+      '@metascraper/helpers': 5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       lodash: 4.18.1
       reachable-url: 2.1.10
     transitivePeerDependencies:
