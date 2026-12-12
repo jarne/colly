@@ -201,7 +201,7 @@ importers:
         version: 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-description:
         specifier: ^5.43.4
-        version: 5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+        version: 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-image:
         specifier: ^5.43.4
         version: 5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
@@ -2311,8 +2311,8 @@ packages:
     resolution: {integrity: sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g==}
     engines: {node: '>=18'}
 
-  metascraper-description@5.58.11:
-    resolution: {integrity: sha512-1b8wm1qMBOVHb/ER5JyToBaA5T7X2UJLZ2kyrPG+o7SpreLMiGejcz4qo81OuAwvjF9u1zvO+2uHtdfDYdE1sw==}
+  metascraper-description@5.58.13:
+    resolution: {integrity: sha512-xf2BH4iYq9+BNPeDsHwOcbGQoj91ITZERALNEoRXn3A7P3/acqNrpi5iOEnfc8y3S4t1V2urY/U+KqyQdayZEg==}
     engines: {node: '>= 22'}
 
   metascraper-image@5.58.11:
@@ -5248,9 +5248,9 @@ snapshots:
 
   merge-descriptors@2.0.0: {}
 
-  metascraper-description@5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
+  metascraper-description@5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
     dependencies:
-      '@metascraper/helpers': 5.58.11(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+      '@metascraper/helpers': 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
     transitivePeerDependencies:
       - '@noble/hashes'
       - canvas
