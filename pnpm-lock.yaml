@@ -213,7 +213,7 @@ importers:
         version: 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       metascraper-title:
         specifier: ^5.43.4
-        version: 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+        version: 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
       mongoose:
         specifier: ^9.0.0
         version: 9.12.3(snappy@7.4.4)
@@ -930,10 +930,6 @@ packages:
 
   '@metascraper/helpers@5.58.13':
     resolution: {integrity: sha512-S5eBkTwNAcCbrA5BnJ6JsrIZ5F+9Z4gb5dy7k+koKFA3qHNQZlh+M8e/BbtuOYj2CTNE4zhLw/5sq2NnhZCqew==}
-    engines: {node: '>= 22.13'}
-
-  '@metascraper/helpers@5.58.7':
-    resolution: {integrity: sha512-4mLJsY7WV9EDY//ibLrDolH1yf3MFs/v6m1FET+pSkTw5w+dgXgW1M/Qxv9plzgj55JCd4JBbbL5ublzBwVBWw==}
     engines: {node: '>= 22.13'}
 
   '@mongodb-js/saslprep@1.6.3':
@@ -1875,10 +1871,6 @@ packages:
     resolution: {integrity: sha512-XXTUwCvisa5oacNGRP9SfNtYBNAMi+RPwBFmblZEF7N7swHYQS6/Zfk7SRwx4D5j3CH211YNRco1DEMNVfZCnQ==}
     engines: {node: '>=16.0.0'}
 
-  file-extension@4.0.5:
-    resolution: {integrity: sha512-l0rOL3aKkoi6ea7MNZe6OHgqYYpn48Qfflr8Pe9G9JPPTx5A+sfboK91ZufzIs59/lPqh351l0eb6iKU9J5oGg==}
-    engines: {node: '>=4'}
-
   fill-range@7.1.1:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
     engines: {node: '>=8'}
@@ -2294,9 +2286,6 @@ packages:
     resolution: {integrity: sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ==}
     engines: {node: '>= 0.8'}
 
-  memoize-one@6.0.0:
-    resolution: {integrity: sha512-rkpe71W0N0c0Xz6QD0eJETuWAJGnJ9afsl1srmwPrI+yBCkge5EycXXbYRyvL29zZVUWQCY7InPRCv3GDXuZNw==}
-
   memoize-one@7.0.0:
     resolution: {integrity: sha512-2N/rFuzS9eTTDXVmo/PO86KmapXPCOqDgR3eOnmWW1NVW8YXGzXcTWMKiGq/VAsYVl42Pd8rQ2DMsoYunIATLw==}
 
@@ -2323,8 +2312,8 @@ packages:
     resolution: {integrity: sha512-TNAGop0UDzm9VRcfVOYti+3le+ZhQ1zeo/t3btgezWDP1wqh4GHT4klMIsThFMnlbYYz5w4s6r79332/bqYloQ==}
     engines: {node: '>= 22'}
 
-  metascraper-title@5.58.7:
-    resolution: {integrity: sha512-mAL7QGDkqnQ4vFmsKj1c+XjOvfcVEFm6GlmuYzgNGIawuL0JLfamxDI6fakyf7mkXhZHX/WNGVdKTiGLVgQsGg==}
+  metascraper-title@5.58.13:
+    resolution: {integrity: sha512-x90Ia30nuBSpF7nksjI5/8KybTpaNLLGfIsBIdP/qanrAB7aYWiZgdQRT5Mz1n4BIZ6AjUGo3mA0YKlCN3+Sbg==}
     engines: {node: '>= 22'}
 
   metascraper@5.58.13:
@@ -2932,15 +2921,8 @@ packages:
     resolution: {integrity: sha512-QXqwfEl9ddlGBaRFXIvNKK6OhipSiLXuRuLJX5DErz0o0Q0rYxulWLdFryTkV5PkdZct5iMInwYEGe/eR++1AA==}
     hasBin: true
 
-  tldts-core@7.5.4:
-    resolution: {integrity: sha512-9+4zWtKEDZ3V3FoZ1B97rv+5z5oqp7yeXGVze3CxgQ+CJro9do9DCPD00wxstYZDXDMXsurkBerFfiB6GYtPbA==}
-
   tldts-core@7.6.4:
     resolution: {integrity: sha512-QywQ9lgQyZMuc3NVlqmuxHOhlwirSdvgD/vDLvX8dZYcYgy1cdri5rY/TXDHcF4J3VBSdJLcJNIJI6zGJ7jE+w==}
-
-  tldts@7.5.4:
-    resolution: {integrity: sha512-Rn2ABgjHZrA+jzqom5zhxA0hLohzYrIgfCPyhpTUxqsUrcsBYuab49LseR9waB9Jr8/MxdodvMHA91oRiGLO3Q==}
-    hasBin: true
 
   tldts@7.6.4:
     resolution: {integrity: sha512-wp+ZdvQyov404xynNcjbXoJyeGM28W/aCwMmry/rJ+Y0SsObukJYkWwuxWGbNpIjeqMaEbNUtXPNtPPfI5cTFA==}
@@ -3035,15 +3017,6 @@ packages:
 
   url-polyfill@1.1.14:
     resolution: {integrity: sha512-p4f3TTAG6ADVF3mwbXw7hGw+QJyw5CnNGvYh5fCuQQZIiuKUswqcznyV3pGDP9j0TSmC4UvRKm8kl1QsX1diiQ==}
-
-  url-regex-safe@4.0.0:
-    resolution: {integrity: sha512-BrnFCWKNFrFnRzKD66NtJqQepfJrUHNPvPxE5y5NSAhXBb4OlobQjt7907Jm4ItPiXaeX+dDWMkcnOd4jR9N8A==}
-    engines: {node: '>= 14'}
-    peerDependencies:
-      re2: ^1.20.1
-    peerDependenciesMeta:
-      re2:
-        optional: true
 
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
@@ -3794,38 +3767,6 @@ snapshots:
       smartquotes: 2.3.2
       tlds: 1.261.0
       tldts: 7.6.4
-      video-extensions: 2.0.0
-    transitivePeerDependencies:
-      - '@noble/hashes'
-      - canvas
-      - debug
-
-  '@metascraper/helpers@5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))':
-    dependencies:
-      audio-extensions: 0.0.0
-      chrono-node: 2.10.3
-      condense-whitespace: 3.0.0
-      data-uri-utils: 1.0.16
-      debug-logfmt: 1.4.20(debug@4.4.3(supports-color@5.5.0))
-      entities: 8.1.0
-      file-extension: 4.0.5
-      has-values: 2.0.1
-      image-extensions: 1.1.0
-      is-relative-url: 4.1.1
-      is-uri: 1.2.14
-      iso-639-3: 3.0.1
-      isostring: 0.0.1
-      jsdom: 30.1.3(@noble/hashes@1.8.0)
-      jsonrepair: 3.15.0
-      lodash: 4.18.1
-      memoize-one: 6.0.0
-      microsoft-capitalize: 1.0.8
-      mime: 4.1.2
-      normalize-url: 9.0.1
-      re2: 1.27.1
-      smartquotes: 2.3.2
-      tldts: 7.5.4
-      url-regex-safe: 4.0.0(re2@1.27.1)
       video-extensions: 2.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -4801,8 +4742,6 @@ snapshots:
     dependencies:
       flat-cache: 4.0.1
 
-  file-extension@4.0.5: {}
-
   fill-range@7.1.1:
     dependencies:
       to-regex-range: 5.0.1
@@ -5204,8 +5143,6 @@ snapshots:
 
   media-typer@1.1.1: {}
 
-  memoize-one@6.0.0: {}
-
   memoize-one@7.0.0: {}
 
   memory-pager@1.5.0: {}
@@ -5248,9 +5185,9 @@ snapshots:
       - canvas
       - debug
 
-  metascraper-title@5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
+  metascraper-title@5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0)):
     dependencies:
-      '@metascraper/helpers': 5.58.7(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
+      '@metascraper/helpers': 5.58.13(@noble/hashes@1.8.0)(debug@4.4.3(supports-color@5.5.0))
     transitivePeerDependencies:
       - '@noble/hashes'
       - canvas
@@ -5931,13 +5868,7 @@ snapshots:
 
   tlds@1.261.0: {}
 
-  tldts-core@7.5.4: {}
-
   tldts-core@7.6.4: {}
-
-  tldts@7.5.4:
-    dependencies:
-      tldts-core: 7.5.4
 
   tldts@7.6.4:
     dependencies:
@@ -6021,13 +5952,6 @@ snapshots:
       punycode: 2.3.1
 
   url-polyfill@1.1.14: {}
-
-  url-regex-safe@4.0.0(re2@1.27.1):
-    dependencies:
-      ip-regex: 4.3.0
-      tlds: 1.261.0
-    optionalDependencies:
-      re2: 1.27.1
 
   util-deprecate@1.0.2: {}
 
