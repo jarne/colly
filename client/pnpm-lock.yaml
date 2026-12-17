@@ -198,7 +198,7 @@ importers:
         version: 4.0.10
       qs:
         specifier: ^6.11.2
-        version: 6.17.1
+        version: 6.17.2
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -706,6 +706,7 @@ packages:
 
   '@lingo.dev/_sdk@0.17.4':
     resolution: {integrity: sha512-l8qwlYhSlUNbglRS3FtvzWI9pBKSK+jVNs58hv0WbD6b/qlMi56f1mMxylD0gNO5ZZO+cWLm15vorORenjzuaQ==}
+    deprecated: 'Deprecated. If your code imports @lingo.dev/_sdk directly, use @lingo.dev/sdk: https://lingo.dev/en/docs/sdk/migrate-from-v0. If it came with the lingo.dev CLI or a compiler, see https://lingo.dev/en/docs/legacy/migrate-from-v1'
 
   '@lingo.dev/_spec@0.49.4':
     resolution: {integrity: sha512-8t9a1FDJ/sVFD9ogGZGIc1voHiEZolQrqHCsPeykmCczwKHwgOZXI2jkSHO21JAyfIQ5QdcBr4NR+I/+tBUB/w==}
@@ -2926,8 +2927,8 @@ packages:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
     engines: {node: '>=6'}
 
-  qs@6.17.1:
-    resolution: {integrity: sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==}
+  qs@6.17.2:
+    resolution: {integrity: sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==}
     engines: {node: '>=0.6'}
 
   rate-limiter-flexible@4.0.1:
@@ -3905,13 +3906,13 @@ snapshots:
   '@gitbeaker/core@39.34.3':
     dependencies:
       '@gitbeaker/requester-utils': 39.34.3
-      qs: 6.17.1
+      qs: 6.17.2
       xcase: 2.0.1
 
   '@gitbeaker/requester-utils@39.34.3':
     dependencies:
       picomatch-browser: 2.2.6
-      qs: 6.17.1
+      qs: 6.17.2
       rate-limiter-flexible: 4.0.1
       xcase: 2.0.1
 
@@ -6782,7 +6783,7 @@ snapshots:
 
   punycode@2.3.1: {}
 
-  qs@6.17.1:
+  qs@6.17.2:
     dependencies:
       es-define-property: 1.0.1
       side-channel: 1.1.1
