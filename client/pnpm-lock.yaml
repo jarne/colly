@@ -216,7 +216,7 @@ importers:
         version: 18.0.4(@types/react@19.3.4)(i18next@27.2.16(typescript@6.0.3))(react@19.3.1)(typescript@6.0.3)
       react-responsive-masonry:
         specifier: ^2.2.0
-        version: 2.9.0(react@19.3.1)
+        version: 2.9.1(react@19.3.1)
       react-router:
         specifier: ^8.0.0
         version: 8.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2981,8 +2981,8 @@ packages:
   react-lifecycles-compat@3.0.4:
     resolution: {integrity: sha512-fBASbA6LnOU9dOU2eW7aQ8xmYBSXUIWr+UmF9b1efZBazGNO+rcXT/icdKnYm2pTwcRylVUYwW7H1PHfLekVzA==}
 
-  react-responsive-masonry@2.9.0:
-    resolution: {integrity: sha512-Gf/YDIkb8+QhIUnofrGihZtU+gyjV+yiDg4mOpjxTJLOQNACSvVZAgIWTaAPrGBO+oig3M9hTwarc+YBuFFCdQ==}
+  react-responsive-masonry@2.9.1:
+    resolution: {integrity: sha512-INlIDNCSuJr3jSGilX+I9CTgQj4a8n0Ck0WrqF0c+Bd1ZIib9gkddWocJoWe0cUwnjQhxlBC2p1xdzWzYOrM/g==}
     peerDependencies:
       react: '>=16.8.0'
 
@@ -6846,7 +6846,7 @@ snapshots:
 
   react-lifecycles-compat@3.0.4: {}
 
-  react-responsive-masonry@2.9.0(react@19.3.1):
+  react-responsive-masonry@2.9.1(react@19.3.1):
     dependencies:
       prop-types: 15.8.1
       react: 19.3.1
