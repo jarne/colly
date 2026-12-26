@@ -268,7 +268,7 @@ importers:
         version: 17.14.0
       lingo.dev:
         specifier: ^0.138.0
-        version: 0.138.18(@types/node@26.6.12)(@types/react@19.3.4)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0)
+        version: 0.138.19(@types/node@26.6.12)(@types/react@19.3.4)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0)
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -1281,9 +1281,9 @@ packages:
       oxc-transform-react:
         optional: true
 
-  '@xmldom/xmldom@0.8.15':
-    resolution: {integrity: sha512-/5NV/vDALVFDXgLmfsy9TRCBlKwO2LNBFzpzvb9iIj+jR+eSc6DLYYvVOdivT/jm7MtU6TebYuRmzEOI7w40UA==}
-    engines: {node: '>=10.0.0'}
+  '@xmldom/xmldom@0.9.12':
+    resolution: {integrity: sha512-5AXjrcMClTryPe9LgZrygpB1lj7s0S9E0+W+AHaVKAVyHanafK86iPSvG5xHVSp/jC+VH1UXu0TAEmY279xH7A==}
+    engines: {node: '>=14.6'}
 
   abort-controller@3.0.0:
     resolution: {integrity: sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg==}
@@ -2461,8 +2461,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lingo.dev@0.138.18:
-    resolution: {integrity: sha512-zjUAi4DFjbD19KwwL5T95kc0NwDwzhmA+yUyv0znrIw/y0q1V3jUfLhf8X7jnamYcxNhwh8psegSE24Dj5wy+A==}
+  lingo.dev@0.138.19:
+    resolution: {integrity: sha512-CX9vvfJ4ZA4OoRLihqHhGrzl6ejZWMVwLSGUF799OCLX3ecofUJAccvrqpCOWOMsWYGbj9jVaoOEhCy5g0//3A==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2883,9 +2883,9 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  plist@3.1.0:
-    resolution: {integrity: sha512-uysumyrvkUX0rX/dEVqt8gC3sTBzd4zoWfLeS29nb53imdaXVvLINYXTI2GNqzaMuvacNx4uJQ8+b3zXR0pkgQ==}
-    engines: {node: '>=10.4.0'}
+  plist@5.0.1:
+    resolution: {integrity: sha512-glEmKqNrWpLJAf7VSUxAUTCQ1eh3R4lm6uOYyiSx/eLSlzh+X/Zw59cJCB5IXVTb7AAr3QKNHo1RF+ZK58MdtA==}
+    engines: {node: '>=18'}
 
   possible-typed-array-names@1.1.0:
     resolution: {integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==}
@@ -4659,7 +4659,7 @@ snapshots:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.3.8(@types/node@26.6.12)(sass@1.108.2)(yaml@2.9.0)
 
-  '@xmldom/xmldom@0.8.15': {}
+  '@xmldom/xmldom@0.9.12': {}
 
   abort-controller@3.0.0:
     dependencies:
@@ -5916,7 +5916,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lingo.dev@0.138.18(@types/node@26.6.12)(@types/react@19.3.4)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0):
+  lingo.dev@0.138.19(@types/node@26.6.12)(@types/react@19.3.4)(encoding@0.1.14)(react@19.3.1)(supports-color@7.2.0):
     dependencies:
       '@ai-sdk/anthropic': 3.0.117(zod@4.6.6)
       '@ai-sdk/google': 3.0.122(zod@4.6.6)
@@ -5984,7 +5984,7 @@ snapshots:
       ora: 8.1.1
       p-limit: 6.2.0
       php-array-reader: 2.1.2
-      plist: 3.1.0
+      plist: 5.0.1
       posthog-node: 5.14.0
       prettier: 3.6.2
       rehype-stringify: 10.0.1
@@ -6743,10 +6743,9 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  plist@3.1.0:
+  plist@5.0.1:
     dependencies:
-      '@xmldom/xmldom': 0.8.15
-      base64-js: 1.5.1
+      '@xmldom/xmldom': 0.9.12
       xmlbuilder: 15.1.1
 
   possible-typed-array-names@1.1.0: {}
